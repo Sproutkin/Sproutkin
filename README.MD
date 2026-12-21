@@ -1,4 +1,5 @@
 $${\color{pink}Drew\ or\  Andrew\  !\  }$$
              $${\color{green}He\ /\ she\ prns\}$$
  $${\color{yelllow}16\ yr\ old\ under 15\ dni pls\ ..\}$$
-  ![Soulvester](./Soulvester.jpg)
+  
+  <img src="./Soulvester.jpg' width="300"
